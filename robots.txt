@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://montdemarsan-plombier.atlas-artisans.com/sitemap.xml
